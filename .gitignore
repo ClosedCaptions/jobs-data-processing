@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+~$*
+
+# Raw job data and personal notes
+data/
+imgs of og instructions/
+
+# Only the three-sheet summary is shared
+output/*
+!output/report_summary.xls
