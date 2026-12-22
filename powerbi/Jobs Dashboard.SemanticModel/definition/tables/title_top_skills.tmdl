@@ -1,0 +1,31 @@
+table title_top_skills
+
+	column 'Job Title'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Job Title
+
+	column Skill
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Skill
+
+	column 'Skill Count'
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Skill Count
+
+	column Rank
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Rank
+
+	partition title_top_skills = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Waterloo\Jobs Data Processing\powerbi\data\title_top_skills.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Job Title", type text}, {"Skill", type text}, {"Skill Count", Int64.Type}, {"Rank", Int64.Type}})
+				in
+				    Typed

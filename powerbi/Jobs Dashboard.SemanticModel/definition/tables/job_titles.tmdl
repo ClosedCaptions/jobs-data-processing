@@ -1,0 +1,47 @@
+table job_titles
+
+	measure 'Total Postings' = SUM ( job_titles[Count] )
+		formatString: 0
+
+	measure 'Distinct Job Titles' = DISTINCTCOUNT ( job_titles[Job Title] )
+		formatString: 0
+
+	measure 'Distinct Skills' = DISTINCTCOUNT ( skills[Skill] )
+		formatString: 0
+
+	measure 'Top Skill' = MAXX ( TOPN ( 1, skills, skills[Count] ), skills[Skill] )
+
+	measure 'Top 3 Titles Share' = DIVIDE ( CALCULATE ( [Total Postings], TOPN ( 3, ALL ( job_titles ), job_titles[Count] ) ), CALCULATE ( [Total Postings], ALL ( job_titles ) ) )
+		formatString: 0.0%
+
+	measure 'Tech Skill Share' = DIVIDE ( CALCULATE ( SUM ( skills[Count] ), skills[Technological Skill] = "Yes" ), SUM ( skills[Count] ) )
+		formatString: 0.0%
+
+	measure 'Top 15 Title Postings' = IF ( RANKX ( ALL ( job_titles ), CALCULATE ( SUM ( job_titles[Count] ) ), , DESC, Skip ) <= 15, SUM ( job_titles[Count] ) )
+		formatString: 0
+
+	measure 'Top 15 Skill Mentions' = IF ( RANKX ( ALL ( skills ), CALCULATE ( SUM ( skills[Count] ) ), , DESC, Skip ) <= 15, SUM ( skills[Count] ) )
+		formatString: 0
+
+	measure 'Non-technical Skill Mentions' = CALCULATE ( SUM ( skills[Count] ), KEEPFILTERS ( skills[Technological Skill] = "No" ) )
+		formatString: 0
+
+	column 'Job Title'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Job Title
+
+	column Count
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Count
+
+	partition job_titles = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\Waterloo\Jobs Data Processing\powerbi\data\job_titles.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Job Title", type text}, {"Count", Int64.Type}})
+				in
+				    Typed

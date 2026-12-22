@@ -9,3 +9,6 @@ imgs of og instructions/
 # Only the three-sheet summary is shared
 output/*
 !output/report_summary.xls
+
+# Power BI local cache and settings
+powerbi/**/.pbi/

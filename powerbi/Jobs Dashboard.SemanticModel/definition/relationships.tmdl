@@ -1,0 +1,7 @@
+relationship rel_1
+	fromColumn: title_top_skills.'Job Title'
+	toColumn: job_titles.'Job Title'
+
+relationship rel_2
+	fromColumn: title_top_skills.Skill
+	toColumn: skills.Skill

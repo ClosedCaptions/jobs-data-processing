@@ -1,0 +1,124 @@
+{
+  "config": "{\"version\": \"5.59\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY26SU12\", \"version\": \"5.59\", \"type\": 2}}, \"activeSectionIndex\": 0}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "SharedResources",
+        "type": 2,
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY26SU12",
+            "path": "BaseThemes/CY26SU12.json",
+            "type": 202
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "ReportSection",
+      "displayName": "Dashboard",
+      "displayOption": 1,
+      "ordinal": 0,
+      "width": 1280,
+      "height": 720,
+      "config": "{}",
+      "filters": "[]",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 15,
+          "z": 0,
+          "width": 195,
+          "height": 110,
+          "config": "{\"name\": \"card0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 15, \"z\": 0, \"width\": 195, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"job_titles.Total Postings\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"j\", \"Entity\": \"job_titles\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"j\"}}, \"Property\": \"Total Postings\"}, \"Name\": \"job_titles.Total Postings\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total Postings'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 225,
+          "y": 15,
+          "z": 0,
+          "width": 195,
+          "height": 110,
+          "config": "{\"name\": \"card1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 225, \"y\": 15, \"z\": 0, \"width\": 195, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"job_titles.Distinct Job Titles\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"j\", \"Entity\": \"job_titles\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"j\"}}, \"Property\": \"Distinct Job Titles\"}, \"Name\": \"job_titles.Distinct Job Titles\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Distinct Job Titles'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 430,
+          "y": 15,
+          "z": 0,
+          "width": 195,
+          "height": 110,
+          "config": "{\"name\": \"card2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 430, \"y\": 15, \"z\": 0, \"width\": 195, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"job_titles.Distinct Skills\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"j\", \"Entity\": \"job_titles\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"j\"}}, \"Property\": \"Distinct Skills\"}, \"Name\": \"job_titles.Distinct Skills\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Distinct Skills'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 635,
+          "y": 15,
+          "z": 0,
+          "width": 195,
+          "height": 110,
+          "config": "{\"name\": \"card3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 635, \"y\": 15, \"z\": 0, \"width\": 195, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"job_titles.Top Skill\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"j\", \"Entity\": \"job_titles\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"j\"}}, \"Property\": \"Top Skill\"}, \"Name\": \"job_titles.Top Skill\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top Skill'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 840,
+          "y": 15,
+          "z": 0,
+          "width": 195,
+          "height": 110,
+          "config": "{\"name\": \"card4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 840, \"y\": 15, \"z\": 0, \"width\": 195, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"job_titles.Tech Skill Share\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"j\", \"Entity\": \"job_titles\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"j\"}}, \"Property\": \"Tech Skill Share\"}, \"Name\": \"job_titles.Tech Skill Share\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Tech Skill Share'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1050,
+          "y": 15,
+          "z": 0,
+          "width": 210,
+          "height": 110,
+          "config": "{\"name\": \"slicer\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1050, \"y\": 15, \"z\": 0, \"width\": 210, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"job_titles.Job Title\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"j\", \"Entity\": \"job_titles\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"j\"}}, \"Property\": \"Job Title\"}, \"Name\": \"job_titles.Job Title\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Pick a job title'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 20,
+          "y": 140,
+          "z": 0,
+          "width": 400,
+          "height": 565,
+          "config": "{\"name\": \"titles\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 140, \"z\": 0, \"width\": 400, \"height\": 565}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"job_titles.Job Title\", \"active\": true}], \"Y\": [{\"queryRef\": \"job_titles.Top 15 Title Postings\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"j\", \"Entity\": \"job_titles\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"j\"}}, \"Property\": \"Job Title\"}, \"Name\": \"job_titles.Job Title\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"j\"}}, \"Property\": \"Top 15 Title Postings\"}, \"Name\": \"job_titles.Top 15 Title Postings\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"j\"}}, \"Property\": \"Top 15 Title Postings\"}}}]}, \"objects\": {\"categoryAxis\": [{\"properties\": {\"maxMarginFactor\": {\"expr\": {\"Literal\": {\"Value\": \"45L\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top 15 job titles by postings'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 435,
+          "y": 140,
+          "z": 0,
+          "width": 400,
+          "height": 565,
+          "config": "{\"name\": \"skills\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 435, \"y\": 140, \"z\": 0, \"width\": 400, \"height\": 565}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"skills.Skill\", \"active\": true}], \"Y\": [{\"queryRef\": \"job_titles.Top 15 Skill Mentions\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"skills\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"job_titles\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Skill\"}, \"Name\": \"skills.Skill\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top 15 Skill Mentions\"}, \"Name\": \"job_titles.Top 15 Skill Mentions\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Top 15 Skill Mentions\"}}}]}, \"objects\": {\"categoryAxis\": [{\"properties\": {\"maxMarginFactor\": {\"expr\": {\"Literal\": {\"Value\": \"45L\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top 15 most requested skills'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 850,
+          "y": 140,
+          "z": 0,
+          "width": 410,
+          "height": 330,
+          "config": "{\"name\": \"matrix\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 850, \"y\": 140, \"z\": 0, \"width\": 410, \"height\": 330}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"title_top_skills.Job Title\", \"active\": true}, {\"queryRef\": \"title_top_skills.Skill\", \"active\": true}], \"Values\": [{\"queryRef\": \"Sum(title_top_skills.Skill Count)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t\", \"Entity\": \"title_top_skills\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t\"}}, \"Property\": \"Job Title\"}, \"Name\": \"title_top_skills.Job Title\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t\"}}, \"Property\": \"Skill\"}, \"Name\": \"title_top_skills.Skill\"}, {\"Aggregation\": {\"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t\"}}, \"Property\": \"Skill Count\"}}, \"Function\": 0}, \"Name\": \"Sum(title_top_skills.Skill Count)\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top skills per job title'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 850,
+          "y": 485,
+          "z": 0,
+          "width": 410,
+          "height": 220,
+          "config": "{\"name\": \"softskills\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 850, \"y\": 485, \"z\": 0, \"width\": 410, \"height\": 220}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"skills.Skill\", \"active\": true}], \"Y\": [{\"queryRef\": \"job_titles.Non-technical Skill Mentions\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"skills\", \"Type\": 0}, {\"Name\": \"m\", \"Entity\": \"job_titles\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Skill\"}, \"Name\": \"skills.Skill\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Non-technical Skill Mentions\"}, \"Name\": \"job_titles.Non-technical Skill Mentions\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Non-technical Skill Mentions\"}}}]}, \"objects\": {\"categoryAxis\": [{\"properties\": {\"maxMarginFactor\": {\"expr\": {\"Literal\": {\"Value\": \"45L\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Non-technical skills requested'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}
